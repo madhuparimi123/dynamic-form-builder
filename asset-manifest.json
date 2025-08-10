@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dynamic-form-builder/static/css/main.e6c13ad2.css",
+    "main.js": "/dynamic-form-builder/static/js/main.cc1031af.js",
+    "index.html": "/dynamic-form-builder/index.html",
+    "main.e6c13ad2.css.map": "/dynamic-form-builder/static/css/main.e6c13ad2.css.map",
+    "main.cc1031af.js.map": "/dynamic-form-builder/static/js/main.cc1031af.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.cc1031af.js"
+  ]
+}
